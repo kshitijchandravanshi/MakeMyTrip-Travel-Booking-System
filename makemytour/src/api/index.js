@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const BACKEND_URL = "your backend url";
+const BACKEND_URL =  "http://localhost:8080";
 
 export const login = async (email, password) => {
   try {
@@ -71,7 +71,8 @@ export const getflight = async () => {
     const data = res.data;
     return data;
   } catch (error) {
-    console.log(data);
+    console.log("Error fetching flights:", error);
+    return [];
   }
 };
 
@@ -131,10 +132,10 @@ export const editflight = async (
 export const gethotel = async () => {
   try {
     const res = await axios.get(`${BACKEND_URL}/hotel`);
-    const data = res.data;
-    return data;
+    return res.data;
   } catch (error) {
-    console.log(data);
+    console.log("Error fetching hotels:", error);
+    return [];
   }
 };
 
