@@ -1,40 +1,78 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/pages/api-reference/create-next-app).
+# MakeMyTrip – Travel Booking System
 
-## Getting Started
+A full-stack travel booking web application inspired by MakeMyTrip, developed using modern web technologies.
 
-First, run the development server:
+## About the Project
+
+MakeMyTrip Travel Booking System is designed to provide users with a convenient platform for exploring and managing travel bookings. The project includes travel-related modules and additional features developed as part of an internship project.
+
+## Tech Stack
+
+**Frontend**
+- Next.js
+- React.js
+- TypeScript
+- JavaScript
+
+**Backend**
+- Java
+- Spring Boot
+- REST APIs
+
+**Database**
+- MongoDB
+
+## Project Features
+
+1. **Live Flight Status** – Flight status, ETA, delay information and notifications.
+2. **Dynamic Pricing** – Dynamic flight pricing and price tracking.
+3. **Cancellation & Refund** – Booking cancellation and refund tracking.
+4. **Seat & Room Selection** – Flight seat and hotel room selection.
+5. **Review & Rating** – User ratings and reviews.
+6. **Personalized Recommendations** – Travel recommendations based on preferences.
+
+## Project Structure
+
+- `makemytour/` – Frontend application
+- `src/main/java/` – Spring Boot backend
+- `src/main/resources/` – Backend configuration
+
+## Installation & Setup
+
+### 1. Clone Repository
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+git clone https://github.com/kshitijchandravanshi/MakeMyTrip-Travel-Booking-System.git
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### 2. Run Frontend
 
-You can start editing the page by modifying `pages/index.tsx`. The page auto-updates as you edit the file.
+```bash
+cd makemytour
+npm install
+npm run dev
+```
 
-[API routes](https://nextjs.org/docs/pages/building-your-application/routing/api-routes) can be accessed on [http://localhost:3000/api/hello](http://localhost:3000/api/hello). This endpoint can be edited in `pages/api/hello.ts`.
+Frontend: http://localhost:3000
 
-The `pages/api` directory is mapped to `/api/*`. Files in this directory are treated as [API routes](https://nextjs.org/docs/pages/building-your-application/routing/api-routes) instead of React pages.
+### 3. Run Backend
 
-This project uses [`next/font`](https://nextjs.org/docs/pages/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+From the main project directory:
 
-## Learn More
+```bash
+.\mvnw.cmd spring-boot:run
+```
 
-To learn more about Next.js, take a look at the following resources:
+Backend: http://localhost:8080
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn-pages-router) - an interactive Next.js tutorial.
+## Developer
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+**Kshitij Chandrawanshi**
 
-## Deploy on Vercel
+B.Tech – Artificial Intelligence & Machine Learning
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Dnyanvilas College of Engineering, Pune
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/pages/building-your-application/deploying) for more details.
+## Project Purpose
+
+Developed as a travel booking and internship project to gain practical experience in full-stack web development.
